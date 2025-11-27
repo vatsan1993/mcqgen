@@ -1,2 +1,5 @@
 env
 .env
+src/__pycache__/
+src/mcqgenerator/__pycache__/
+logs/
