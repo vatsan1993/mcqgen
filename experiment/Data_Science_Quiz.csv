@@ -1,6 +1,6 @@
 MCQ,Choices,Correct
-What is machine learning primarily concerned with?,a: Development of software applications | b: Development and study of statistical algorithms | c: Building physical robots | d: Creating virtual reality environments,b
-Which field of study focuses on exploratory data analysis via unsupervised learning?,a: Machine learning | b: Deep learning | c: Data mining | d: Predictive analytics,c
-What is the application of machine learning to business problems known as?,a: Natural language processing | b: Computer vision | c: Speech recognition | d: Predictive analytics,d
-Which mathematical methods form the foundations of machine learning?,a: Linear algebra | b: Statistics and mathematical optimisation | c: Calculus | d: Geometry,b
-What framework provides a mathematical and statistical description for machine learning?,a: Deep learning framework | b: Empirical risk minimisation framework | c: Approximate learning framework | d: Unsupervised learning framework,b
+What is machine learning?,a: A field of study in artificial intelligence concerned with developing and studying statistical algorithms | b: A field of study in computer programming concerned with developing video games | c: A field of study in biology concerned with studying plant growth | d: A field of study in history concerned with ancient civilizations,a
+Which field does machine learning find application in?,a: Natural language processing | b: Cooking recipes | c: Fashion design | d: Car mechanics,a
+What are the foundations of machine learning?,a: Statistics and mathematical optimization | b: Art and literature | c: Music and dance | d: Sports and fitness,a
+What is data mining focused on?,a: Exploratory data analysis via unsupervised learning | b: Exploring outer space | c: Exploring underwater caves | d: Exploring haunted houses,a
+What framework provides a mathematical and statistical description for machine learning?,a: Probably approximately correct learning | b: Definitely incorrect learning | c: Possibly precise learning | d: Absolutely wrong learning,a
